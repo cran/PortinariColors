@@ -1,7 +1,7 @@
 Package: PortinariColors
 Type: Package
 Title: Color Palettes Inspired by the Paintings of Candido Portinari
-Version: 0.3.0
+Version: 0.4.0
 Authors@R: 
     person("Rafa", "Lopes", email = "lopes1313@gmail.com",
            role = c("aut", "cre"))
@@ -24,8 +24,8 @@ Suggests: spelling, testthat (>= 3.1.5)
 Config/testthat/edition: 3
 Config/Needs/website: pkgdown, rmarkdown, knitr
 NeedsCompilation: no
-Packaged: 2026-10-18 17:18:16 UTC; rl957
+Packaged: 2026-12-04 15:53:07 UTC; rl957
 Author: Rafa Lopes [aut, cre]
 Maintainer: Rafa Lopes <lopes1313@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-10-28 11:30:15 UTC
+Date/Publication: 2026-12-04 16:10:26 UTC
